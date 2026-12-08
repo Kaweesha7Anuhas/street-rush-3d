@@ -1,0 +1,6 @@
+# Normalize line endings to LF in the repository; Windows editors may convert the working copy.
+* text=auto eol=lf
+
+# Lockfile and scripts should be treated as text.
+package-lock.json text eol=lf
+*.sh text eol=lf
