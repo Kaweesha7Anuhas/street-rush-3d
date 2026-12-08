@@ -1,3 +1,4 @@
+import { HeroCanvas } from './components/HeroCanvas'
 import { Link } from 'react-router-dom'
 import { Play, Map, Trophy } from 'lucide-react'
 import { Button } from '../../shared/ui/Button'
@@ -51,9 +52,9 @@ export function HomePage() {
           <p className="hero__meta">Free to play · No login · Desktop & mobile</p>
         </div>
 
-        {/* 3D Scene Placeholder (Phase 2B) */}
-        <div className="hero__scene-placeholder">
-          <div className="hero__scene-label">3D Showcase Loading (Phase 2B)</div>
+        {/* Live Three.js Showcase */}
+        <div className="hero__scene-container">
+          <HeroCanvas />
         </div>
       </header>
 
