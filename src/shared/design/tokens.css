@@ -1,0 +1,49 @@
+/* src/shared/design/tokens.css */
+:root {
+  /* --- Brand Colors (Section 25B) --- */
+  --color-background: #101217; /* Asphalt Black */
+  --color-primary: #d8ff42; /* Electric Lime */
+  --color-text: #f5f5f0; /* Off White */
+  --color-warning: #ff783d; /* Rush Orange */
+  --color-secondary: #5495d9; /* Cool Blue */
+  --color-reward: #ffd700; /* Gold */
+
+  /* --- Derived Surfaces & Borders --- */
+  --color-surface: #1a1c23;
+  --color-border: #2a2c35;
+  --color-text-muted: #9ca3af;
+
+  /* --- Typography --- */
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* --- Spacing --- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-12: 4rem;
+
+  /* --- Radii & Shadows --- */
+  --radius-md: 8px;
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+/* Base Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
