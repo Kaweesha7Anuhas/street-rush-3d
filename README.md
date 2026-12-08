@@ -30,16 +30,16 @@ A free-to-play, no-login, 3D endless skateboarding survival game built for deskt
 
 ## Commands
 
-| Command | Purpose |
-|---|---|
-| `npm install` | Install dependencies |
-| `npm run dev` | Start Vite dev server at `http://localhost:5173` |
-| `npm run lint` | Oxlint (React, TypeScript, accessibility rules) |
-| `npm run typecheck` | `tsc -b` across project references |
-| `npm run format` | Prettier — write |
-| `npm run format:check` | Prettier — check only |
-| `npm run build` | Production build into `dist/` |
-| `npm run preview` | Serve the production build locally |
+| Command                         | Purpose                                             |
+| ------------------------------- | --------------------------------------------------- |
+| `npm install`                   | Install dependencies                                |
+| `npm run dev`                   | Start Vite dev server at `http://localhost:5173`    |
+| `npm run lint`                  | Oxlint (React, TypeScript, accessibility rules)     |
+| `npm run typecheck`             | `tsc -b` across project references                  |
+| `npm run format`                | Prettier — write                                    |
+| `npm run format:check`          | Prettier — check only                               |
+| `npm run build`                 | Production build into `dist/`                       |
+| `npm run preview`               | Serve the production build locally                  |
 | `npm run dev -- --host 0.0.0.0` | LAN dev server (for phone testing on trusted Wi-Fi) |
 
 ---
